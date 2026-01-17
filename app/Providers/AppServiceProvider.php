@@ -18,7 +18,7 @@ class AppServiceProvider extends ServiceProvider
     {
         // penting buat kasus https via ngrok / reverse proxy
         if (app()->environment('local')) {
-            URL::forceScheme('https');
+            URL::forceScheme('http');
         }
 
         View::composer('layouts.blog', function ($view) {
